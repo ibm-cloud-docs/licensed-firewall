@@ -37,8 +37,7 @@ toc:
       id: reference
       topics:
       - default-configuration.md
-      - shared-responsibilities.md<staged>
-      - roles.md</staged>
+      - shared-responsibilities.md
       - techxchange-blogs.md
   - navgroup:
       id: help
