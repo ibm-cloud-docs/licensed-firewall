@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-10-12"
+lastupdated: "2026-11-20"
 
 keywords: FortiGate FAQ, licensed firewall questions, license plan, FortiGate VPC, firewall billing, resize firewall, HA firewall
 
@@ -38,6 +38,12 @@ No. The license plan is fixed at deployment time and cannot be changed on an exi
 {: faq}
 
 Yes. You can resize the underlying virtual server instance to a different profile without changing the license plan. The license and associated billing remain unchanged after a resize. Stop the instance before you resize it. For more information, see [Resizing a firewall virtual server instance](/docs/licensed-firewall?topic=licensed-firewall-changing-firewall-instance-profile-or-license-plan).
+
+## Does IBM publish throughput, bandwidth, or concurrent session data for FortiGate-VM?
+{: #faq-performance-data}
+{: faq}
+
+[REVIEW]{: tag-red} No. IBM does not publish datasheets, benchmarks, or sizing estimates for FortiGate-VM on IBM Cloud VPC, because performance depends on many factors in your environment. Fortinet publishes a datasheet that you can use as an example, but its figures were not produced on IBM Cloud infrastructure and do not represent the performance that you can expect. To validate your sizing, create a proof of concept (POC) deployment and test it with your own workload. For more information, see [Performance and sizing considerations](/docs/licensed-firewall?topic=licensed-firewall-performance-sizing).
 
 ## How is the FortiGate-VM license applied?
 {: #faq-license-applied}
