@@ -49,7 +49,7 @@ Many factors affect the throughput, bandwidth, and session capacity of your fire
 - **IPsec tunnels**: Whether traffic runs over an IPsec tunnel, and which encryption and hashing ciphers the tunnel uses.
 - **Network path**: Whether traffic runs over the public internet, a load balancer, IBM Cloud Direct Link, or another path.
 
-## Validating your sizing with a POC
+## Validating your sizing with a proof of concept (POC)
 {: #performance-poc}
 
 If you have any concerns about performance, deploy a POC before you commit to a production deployment. The firewall is easy to deploy and delete, so a POC is a low-effort way to measure performance with your own traffic, security services, and network path.
