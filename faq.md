@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-11-20"
+lastupdated: "2026-11-23"
 
 keywords: FortiGate FAQ, licensed firewall questions, license plan, FortiGate VPC, firewall billing, resize firewall, HA firewall
 
@@ -43,7 +43,7 @@ Yes. You can resize the underlying virtual server instance to a different profil
 {: #faq-performance-data}
 {: faq}
 
-[REVIEW]{: tag-red} No. IBM does not publish datasheets, benchmarks, or sizing estimates for FortiGate-VM on IBM Cloud VPC, because performance depends on many factors in your environment. Fortinet publishes a datasheet that you can use as an example, but its figures were not produced on IBM Cloud infrastructure and do not represent the performance that you can expect. To validate your sizing, create a proof of concept (POC) deployment and test it with your own workload. For more information, see [Performance and sizing considerations](/docs/licensed-firewall?topic=licensed-firewall-performance-sizing).
+No. IBM does not publish datasheets, benchmarks, or sizing estimates for FortiGate-VM on IBM Cloud VPC, because performance depends on many factors in your environment. Fortinet publishes a datasheet that you can use as an example, but its figures were not produced on IBM Cloud infrastructure and do not represent the performance that you can expect. To validate your sizing, create a proof of concept (POC) deployment and test it with your own workload. For more information, see [Performance and sizing considerations](/docs/licensed-firewall?topic=licensed-firewall-performance-sizing).
 
 ## How is the FortiGate-VM license applied?
 {: #faq-license-applied}
