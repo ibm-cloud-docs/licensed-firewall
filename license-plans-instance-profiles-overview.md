@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-08"
+lastupdated: "2026-11-23"
 
 keywords: firewall, license plans, vsi profiles, instance sizing, deployment sizes, pricing, firewall pricing, license plan pricing
 
@@ -31,7 +31,7 @@ The license plan and virtual server profile are linked at deployment time.
 
 Review the following considerations before you select your license plan and deployment size:
 
-- Larger deployment sizes provide higher throughput and session capacity.
+- Larger deployment sizes provide higher throughput and session capacity. Actual performance varies by environment. To validate sizing before you commit to a production deployment, create a proof of concept (POC) deployment. For more information, see [Performance and sizing considerations](/docs/licensed-firewall?topic=licensed-firewall-performance-sizing).
 - The selected license plan determines the available sizing options and scaling limits.
 - Some instance configurations might be less suitable for high availability or hub-and-spoke architectures. Review network design requirements before you select a deployment.
 - All deployments include FortiCare Premium support.
@@ -127,6 +127,9 @@ AI-based inline malware prevention is included with the Enterprise license and c
 {: #sizing-and-scaling-characteristics}
 
 Understanding the sizing and scaling characteristics helps you select the appropriate deployment size for your workload requirements.
+
+IBM does not publish performance data for FortiGate-VM on IBM Cloud VPC. For the factors that affect performance and guidance on creating a proof of concept (POC), see [Performance and sizing considerations](/docs/licensed-firewall?topic=licensed-firewall-performance-sizing).
+{: important}
 
 ### Deployment sizes
 {: #deployment-size-definitions}
@@ -233,5 +236,6 @@ Consider the following factors when you evaluate instance profiles for your depl
 ## Related links
 {: #license-plans-related-links}
 
+- [Performance and sizing considerations](/docs/licensed-firewall?topic=licensed-firewall-performance-sizing)
 - [Deploying a licensed FortiGate firewall](/docs/licensed-firewall?topic=licensed-firewall-deploy-single-vm)
 - [Resizing a firewall virtual server instance](/docs/licensed-firewall?topic=licensed-firewall-changing-firewall-instance-profile-or-license-plan)
