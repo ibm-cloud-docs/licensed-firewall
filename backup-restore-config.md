@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate backup, FortiGate restore, export configuration, import configuration, FortiGate config backup
 
@@ -13,10 +13,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Backing up and restoring the FortiGate-VM configuration
+# Backing up and restoring FortiGate-VM configuration on IBM Cloud
 {: #backup-restore-fortigate-config}
 
-Back up your FortiGate-VM configuration regularly to protect against data loss and to simplify migration between deployments. You can back up and restore the configuration by using the FortiGate web console or the CLI.
+Learn how to back up and restore your FortiGate-VM configuration on IBM Cloud by using the FortiGate web console or the CLI. Back up your configuration regularly to protect against data loss and to simplify migration between deployments.
 {: shortdesc}
 
 IBM does not back up your FortiGate-VM configuration. You are responsible for maintaining backups and storing them securely.

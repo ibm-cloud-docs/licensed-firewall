@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: VNF license service, FortiGate license check, software attachment, entitlement, license service verification
 
@@ -14,12 +14,12 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why doesn't my FortiGate-VM instance show a valid license entitlement?
+# Why doesn't my FortiGate-VM show a valid license entitlement?
 {: #troubleshoot-check-vnf-license-service}
 {: troubleshoot}
 {: support}
 
-After deployment, the FortiGate-VM instance does not show a valid license entitlement from the VNF License Service.
+After deployment on IBM Cloud, the FortiGate-VM instance does not show a valid license entitlement from the VNF License Service. Verify the software attachment for the instance.
 {: shortdesc}
 
 The FortiGate-VM license shows as invalid, or it is unclear whether the instance was provisioned with a license through the VNF License Service and whether the license entitlement is correctly associated with the instance.

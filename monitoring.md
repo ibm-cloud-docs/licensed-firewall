@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate monitoring, firewall logs, FortiGate metrics, IBM Cloud Monitoring, fortigate health, traffic monitoring, VPC flow logs
 
@@ -13,10 +13,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Monitoring your FortiGate-VM firewall
+# Monitoring your FortiGate-VM firewall on IBM Cloud
 {: #monitoring}
 
-Monitor the health, performance, and traffic of your FortiGate-VM firewall to detect issues and validate that policies are working as expected.
+Learn how to monitor the health, performance, and traffic of your FortiGate-VM firewall on IBM Cloud to detect issues and validate that policies are working as expected.
 {: shortdesc}
 
 Monitoring responsibilities are split between IBM Cloud infrastructure tooling and the FortiGate management interface. IBM Cloud provides visibility into the underlying virtual server instance health and network flow data. FortiGate-VM provides traffic logs, security event logs, and policy-level diagnostics.

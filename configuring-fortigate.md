@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate configuration, firewall policy, configure FortiGate, initial setup, routing, security profiles, FortiGate web console
 
@@ -13,10 +13,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring your FortiGate-VM firewall after deployment
+# Configuring FortiGate-VM on IBM Cloud after deployment
 {: #configuring-fortigate}
 
-After you log in to the FortiGate web console for the first time, the firewall is running with its default bootstrap configuration. The bootstrap configuration initializes the system settings that are required for IBM Cloud integration, but it does not include any firewall policies. No traffic is inspected or permitted through the firewall until you create policies.
+Learn how to configure your FortiGate-VM firewall on IBM Cloud after deployment, including changing the administrator password and updating the API key. After you log in to the FortiGate web console for the first time, the firewall is running with its default bootstrap configuration. The bootstrap configuration initializes the system settings that are required for IBM Cloud integration, but it does not include any firewall policies. No traffic is inspected or permitted through the firewall until you create policies.
 {: shortdesc}
 
 Before you make changes, review [Understanding the default firewall configuration](/docs/licensed-firewall?topic=licensed-firewall-understanding-default-firewall-configuration) to understand what IBM applied during provisioning. Use the following information as a starting checklist for the configuration tasks you should complete before putting the firewall into production.

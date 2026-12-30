@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-11-23"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate performance, firewall sizing, throughput, concurrent sessions, bandwidth, proof of concept, POC, FortiGate datasheet
 
@@ -13,10 +13,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Performance and sizing considerations for FortiGate-VM
+# Understanding FortiGate-VM performance and sizing
 {: #performance-sizing}
 
-IBM does not publish performance data for FortiGate-VM on IBM Cloud VPC, and many factors affect the performance that you see. Before you size a production deployment, create a proof of concept (POC) deployment and test it with your own workload.
+Learn about the factors that affect FortiGate-VM performance on IBM Cloud VPC and how to size your deployment. IBM does not publish performance data, so before you size a production deployment, create a proof of concept (POC) deployment and test it with your own workload.
 {: shortdesc}
 
 IBM does not publish datasheets, benchmarks, or sizing estimates for throughput, bandwidth, traffic I/O, or concurrent sessions for FortiGate-VM on IBM Cloud VPC. You cannot determine the performance of your deployment before you deploy it. To validate your sizing, create a POC deployment and test it with your own workload.

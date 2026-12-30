@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate VSI failed, virtual server instance failed, provisioning failed state, FortiGate deployment failed
 
@@ -14,12 +14,12 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why is my FortiGate virtual server instance in a Failed state?
+# Why is my FortiGate-VM in a Failed state on IBM Cloud?
 {: #troubleshoot-vsi-failed-state}
 {: troubleshoot}
 {: support}
 
-After ordering a FortiGate-VM instance from the IBM Cloud catalog, the virtual server instance is in a `Failed` state.
+After you order a FortiGate-VM instance from the IBM Cloud catalog, the virtual server instance is in a `Failed` state. Delete the instance and retry the deployment.
 {: shortdesc}
 
 The virtual server instance shows a `Failed` status in the IBM Cloud console. The instance is shut down and the FortiGate-VM is not accessible.

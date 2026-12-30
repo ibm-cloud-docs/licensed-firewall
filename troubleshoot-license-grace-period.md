@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate license grace period, FortiFlex grace period, FortiGuard connectivity, license expiring, license warning, license invalid
 
@@ -14,12 +14,12 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why is my FortiGate-VM license showing as invalid, warning, or in a grace period?
+# Why is my FortiGate-VM license invalid or in a grace period?
 {: #troubleshoot-license-grace-period}
 {: troubleshoot}
 {: support}
 
-The FortiGate-VM FortiFlex license shows a status of `Invalid`, `Warning`, or `Grace Period` instead of `Valid`.
+The FortiGate-VM FortiFlex license on IBM Cloud shows a status of `Invalid`, `Warning`, or `Grace Period` instead of `Valid`. Restore connectivity to FortiGuard to resolve the issue.
 {: shortdesc}
 
 The FortiGate CLI or FortiGuard subscription service shows a license status of `Warning`, `Grace Period`, or `Invalid`. FortiGuard subscription services might be degraded or unavailable, and the instance might have stopped processing traffic.

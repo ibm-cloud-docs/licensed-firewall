@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-12"
+lastupdated: "2026-12-30"
 
 keywords: deploy firewall, FortiGate, single VM, Terraform, Schematics
 
@@ -12,10 +12,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deploying a FortiGate Single VM firewall
+# Deploying a FortiGate Single VM firewall on IBM Cloud VPC
 {: #deploy-single-vm}
 
-The Single VM offering deploys one FortiGate-VM next-generation firewall virtual machine into your VPC. It provides a single public interface (`port1`) and a single private interface (`port2`) with no redundancy. This topology is suited for development, testing, or workloads where a brief interruption during instance recovery is acceptable.
+Learn how to deploy the Single VM offering, which places one FortiGate-VM next-generation firewall virtual machine into your IBM Cloud VPC. It provides a single public interface (`port1`) and a single private interface (`port2`) with no redundancy. This topology is suited for development, testing, or workloads where a brief interruption during instance recovery is acceptable.
 {: shortdesc}
 
 ## Before you begin

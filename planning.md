@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-23"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate planning, licensed firewall planning, FortiGate limitations, security group, Fortinet notifications
 
@@ -12,10 +12,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Planning for FortiGate-VM on IBM Cloud VPC
+# Planning your FortiGate-VM deployment on IBM Cloud VPC
 {: #planning}
 
-Before you deploy a FortiGate-VM firewall, review the following topics and considerations to ensure that your configuration meets your security, compliance, and operational requirements.
+Before you deploy a FortiGate-VM firewall on IBM Cloud VPC, review the following topics and considerations to ensure that your configuration meets your security, compliance, and operational requirements.
 {: shortdesc}
 
 ## Before you deploy

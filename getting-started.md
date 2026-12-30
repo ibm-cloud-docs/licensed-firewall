@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-11-23"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate, IBM Cloud VPC, licensed firewall, fortinet, next-generation firewall, NGFW, paygo firewall
 
@@ -13,10 +13,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting started with Fortinet FortiGate for IBM Cloud VPC
+# Getting started with Fortinet FortiGate on IBM Cloud VPC
 {: #getting-started}
 
-IBM Cloud Virtual Private Cloud (VPC) provides a scalable and secure foundation for hosting modern cloud workloads. Within this environment, Fortinet FortiGate next-generation firewall technology delivers complete content and network protection and is available for deployment on IBM Cloud VPC.
+Learn how to deploy Fortinet FortiGate next-generation firewall technology on IBM Cloud Virtual Private Cloud (VPC), a scalable and secure foundation for hosting modern cloud workloads. Fortinet FortiGate delivers complete content and network protection in this environment.
 {: shortdesc}
 
 Deployed in a VPC architecture, FortiGate-VM provides centralized visibility and control over network traffic entering, leaving, and moving within the virtual private network. This enables organizations to apply consistent security policies, improve workload segmentation, and protect applications from a wide range of evolving cyberthreats while maintaining cloud agility and scalability.

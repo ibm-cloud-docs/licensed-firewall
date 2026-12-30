@@ -11,40 +11,62 @@ toc:
   - navgroup:
       id: learn
       topics:
-      - getting-started.md
-      - license-plans-instance-profiles-overview.md
-      - performance-sizing.md
-      - licensing.md
-      - planning.md
-      - release-notes.md
+      - topic: getting-started.md
+        navtitle: Getting started
+      - topic: license-plans-instance-profiles-overview.md
+        navtitle: License plans and profiles
+      - topic: performance-sizing.md
+        navtitle: Performance and sizing
+      - topic: licensing.md
+        navtitle: FortiGate-VM licensing
+      - topic: planning.md
+        navtitle: Planning your deployment
+      - topic: release-notes.md
+        navtitle: Release notes
   - navgroup:
       id: howto
       topics:
       - topicgroup:
           label: Deploying a licensed FortiGate firewall
           topics:
-          - deploy-single-vm.md
-          - deploy-ha-single-zone.md
-          - deploy-ha-cross-zone.md
-      - access.md
-      - configuring-fortigate.md
-      - pricing-plans.md
-      - backup-restore-config.md
-      - security-services.md
-      - monitoring.md
-      - security-best-practices.md
-      - addressing-vulnerabilities.md
+          - topic: deploy-single-vm.md
+            navtitle: Single VM firewall
+          - topic: deploy-ha-single-zone.md
+            navtitle: HA Single Zone firewall
+          - topic: deploy-ha-cross-zone.md
+            navtitle: HA Cross Zone firewall
+      - topic: access.md
+        navtitle: Accessing your firewall
+      - topic: configuring-fortigate.md
+        navtitle: Configuring after deployment
+      - topic: pricing-plans.md
+        navtitle: Resizing the firewall instance
+      - topic: backup-restore-config.md
+        navtitle: Backing up and restoring
+      - topic: security-services.md
+        navtitle: Enabling security services
+      - topic: monitoring.md
+        navtitle: Monitoring your firewall
+      - topic: security-best-practices.md
+        navtitle: Security best practices
+      - topic: addressing-vulnerabilities.md
+        navtitle: Managing firmware updates
   - navgroup:
       id: reference
       topics:
-      - default-configuration.md
-      - shared-responsibilities.md
-      - techxchange-blogs.md
+      - topic: default-configuration.md
+        navtitle: Default firewall configuration
+      - topic: shared-responsibilities.md
+        navtitle: Shared responsibilities
+      - topic: techxchange-blogs.md
+        navtitle: TechXchange blogs
   - navgroup:
       id: help
       topics:
-      - get-help.md
-      - faq.md
+      - topic: get-help.md
+        navtitle: Getting help and support
+      - topic: faq.md
+        navtitle: FAQ
       - topicgroup:
           id: troubleshooting
           label: Troubleshooting
@@ -52,14 +74,22 @@ toc:
           - topicgroup:
               label: Provisioning failures
               topics:
-              - troubleshoot-schematics-deployment.md
-              - troubleshoot-check-vnf-license-service.md
-              - troubleshoot-fortiflex-not-accessible.md
-              - troubleshoot-vsi-failed-state.md
+              - topic: troubleshoot-schematics-deployment.md
+                navtitle: Schematics deployment failed
+              - topic: troubleshoot-check-vnf-license-service.md
+                navtitle: Invalid license entitlement
+              - topic: troubleshoot-fortiflex-not-accessible.md
+                navtitle: FortiFlex not accessible
+              - topic: troubleshoot-vsi-failed-state.md
+                navtitle: Instance in Failed state
           - topicgroup:
               label: Post-provisioning failures
               topics:
-              - troubleshoot.md
-              - troubleshoot-cannot-connect.md
-              - troubleshoot-ha-sync.md
-              - troubleshoot-license-grace-period.md
+              - topic: troubleshoot.md
+                navtitle: License not active
+              - topic: troubleshoot-cannot-connect.md
+                navtitle: Cannot connect to firewall
+              - topic: troubleshoot-ha-sync.md
+                navtitle: HA synchronization failing
+              - topic: troubleshoot-license-grace-period.md
+                navtitle: License invalid or grace period
