@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: access fortigate, FortiGate web console, SSH fortigate, floating IP, fortigate login, security group inbound rule
 
@@ -12,10 +12,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Accessing your FortiGate-VM firewall
+# Accessing your FortiGate-VM firewall on IBM Cloud
 {: #access-firewall}
 
-After you deploy a FortiGate-VM firewall, you can access it through the FortiGate web console or SSH.
+Learn how to access your FortiGate-VM firewall on IBM Cloud after deployment through the FortiGate web console or SSH, and how to configure management access.
 {: shortdesc}
 
 The firewall is not reachable immediately after deployment. Two dedicated security groups are created automatically, one for the public interface and one for the private interface. Both include restrictive pre-configured inbound rules that allow the instance to download the license and enable cluster synchronization. They do not permit management access. A floating IP is assigned to `port4` (the management interface) and is visible in your VPC resources, but all connection attempts time out until you complete Step 1.

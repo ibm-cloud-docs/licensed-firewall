@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate security, firewall best practices, security group, admin access, FortiGate hardening, management access, least privilege
 
@@ -12,10 +12,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Security best practices for FortiGate-VM on IBM Cloud VPC
+# Securing FortiGate-VM on IBM Cloud VPC: best practices
 {: #fortigate-security-best-practices}
 
-Follow these security best practices to reduce the attack surface of your FortiGate-VM deployment, protect management access, and maintain a strong security posture throughout the lifecycle of your firewall.
+Follow these security best practices to reduce the attack surface of your FortiGate-VM deployment on IBM Cloud VPC, protect management access, and maintain a strong security posture throughout the lifecycle of your firewall.
 {: shortdesc}
 
 ## Restrict management access through the security group

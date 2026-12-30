@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate deployment failed, Schematics error, Terraform failed, cart creation failed, firewall deployment error
 
@@ -14,12 +14,12 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why did my FortiGate-VM deployment fail in Schematics?
+# Why did my FortiGate-VM deployment fail in IBM Cloud Schematics?
 {: #troubleshoot-schematics-deployment}
 {: troubleshoot}
 {: support}
 
-A FortiGate-VM firewall deployment started from the IBM Cloud catalog did not complete successfully.
+A FortiGate-VM deployment started from the IBM Cloud catalog did not complete successfully in Schematics. Check input variables, IAM permissions, and resource quotas.
 {: shortdesc}
 
 The IBM Cloud Schematics workspace log shows one or more Terraform errors, the deployment stops before finishing, or the log completes without displaying both **Terraform commands successful** and **Cart creation successful**.

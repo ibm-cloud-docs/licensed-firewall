@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: firewall default configuration, FortiGate-VM default config, HA configuration, bootstrap configuration, SDN connector, public address range, cloud-init
 
@@ -12,10 +12,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding the default firewall configuration
+# Understanding the default FortiGate-VM firewall configuration
 {: #understanding-default-firewall-configuration}
 
-Each FortiGate-VM firewall offering is deployed with a default bootstrap configuration that IBM Cloud applies during provisioning. The bootstrap configuration initializes the firewall with the required system settings before the instance becomes available.
+Learn about the default bootstrap configuration that IBM Cloud applies to each FortiGate-VM firewall offering during provisioning. The bootstrap configuration initializes the firewall with the required system settings before the instance becomes available.
 {: shortdesc}
 
 Depending on the deployment model, the bootstrap configuration configures:

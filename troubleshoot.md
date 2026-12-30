@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate license not active, license error, fortigate license, metadata service, cloud-init license, cloud-init logs, FortiFlex, license injection
 
@@ -14,12 +14,12 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why is the FortiGate-VM license not active after deployment?
+# Why is my FortiGate-VM license not active on IBM Cloud?
 {: #troubleshoot-licensed-firewall}
 {: troubleshoot}
 {: support}
 
-After you deploy a FortiGate-VM instance, the license status shows as inactive or unlicensed in the FortiGate web console.
+After you deploy a FortiGate-VM instance on IBM Cloud, the license status shows as inactive or unlicensed in the FortiGate web console. Check the instance metadata service, Schematics workspace logs, and outbound connectivity.
 {: shortdesc}
 
 When you log in to the FortiGate web console and navigate to **System > FortiGuard**, the license status appears as **Invalid**, **Expired**, or **Not registered**, and FortiGuard services are not available.

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: shared responsibilities, customer responsibilities, IBM responsibilities, FortiGate support, firewall operations, patch management
 
@@ -12,10 +12,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Shared responsibilities for FortiGate-VM licensed firewall
+# Understanding shared responsibilities for FortiGate-VM
 {: #shared-responsibilities}
 
-The FortiGate-VM licensed firewall is a customer-managed service. IBM provides license management and technical support coordination, but you are responsible for deploying, configuring, operating, and maintaining your FortiGate-VM instances. Use this topic to understand where IBM responsibilities end and yours begin.
+Learn how responsibilities are shared between IBM and you for the FortiGate-VM licensed firewall on IBM Cloud. The FortiGate-VM licensed firewall is a customer-managed service. IBM provides license management and technical support coordination, but you are responsible for deploying, configuring, operating, and maintaining your FortiGate-VM instances. Use this topic to understand where IBM responsibilities end and yours begin.
 {: shortdesc}
 
 ## IBM responsibilities

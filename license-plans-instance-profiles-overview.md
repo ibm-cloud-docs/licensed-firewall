@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-23"
+lastupdated: "2026-12-30"
 
 keywords: firewall, license plans, vsi profiles, instance sizing, deployment sizes, pricing, firewall pricing, license plan pricing
 
@@ -12,10 +12,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About firewall license plans, instance profiles, and pricing
+# Understanding firewall license plans, profiles, and pricing
 {: #about-firewall-license-plans-and-instance-profiles}
 
-When you provision a licensed firewall, the system automatically assigns a virtual server instance profile based on the license plan that you select.
+Learn about firewall license plans, instance profiles, and pricing on IBM Cloud. When you provision a licensed firewall, the system automatically assigns a virtual server instance profile based on the license plan that you select.
 {: shortdesc}
 
 The license plan determines:

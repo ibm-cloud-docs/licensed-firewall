@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate HA sync, HA synchronization, HA heartbeat, FortiGate cluster, passive node, out of sync, license invalid
 
@@ -14,12 +14,12 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why is HA synchronization failing after deployment?
+# Why is FortiGate-VM HA synchronization failing?
 {: #troubleshoot-ha-sync}
 {: troubleshoot}
 {: support}
 
-After you deploy an HA Single Zone or HA Cross Zone FortiGate-VM pair, the HA cluster fails to synchronize or the passive node does not appear in the cluster.
+After you deploy an HA Single Zone or HA Cross Zone FortiGate-VM pair on IBM Cloud, HA synchronization fails or the passive node does not appear in the cluster.
 {: shortdesc}
 
 The FortiGate web console or CLI shows the passive node as out of sync, missing from the cluster, or in a standalone state.

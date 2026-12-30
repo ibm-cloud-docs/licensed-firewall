@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-12"
+lastupdated: "2026-12-30"
 
 keywords: deploy firewall, FortiGate, HA cross zone, high availability, Terraform, Schematics, public address range
 
@@ -12,10 +12,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deploying a FortiGate-VM HA Cross Zone firewall
+# Deploying a FortiGate-VM HA Cross Zone firewall on IBM Cloud VPC
 {: #deploy-ha-cross-zone}
 
-The HA Cross Zone offering deploys two FortiGate-VM next-generation firewall instances as an active/passive (A/P) cluster across two separate availability zones. In addition to automatic failover via the IBM Cloud SDN connector, a public address range enables the cluster's floating IP address to move between zones, providing resilience against a full zone outage. This is the highest-availability topology and is recommended for production workloads with strict uptime requirements.
+Learn how to deploy a highly available FortiGate-VM firewall across two zones on IBM Cloud VPC for production workloads with strict uptime requirements. The HA Cross Zone offering deploys two FortiGate-VM next-generation firewall instances as an active/passive (A/P) cluster across two separate availability zones. In addition to automatic failover via the IBM Cloud SDN connector, a public address range enables the cluster's floating IP address to move between zones, providing resilience against a full zone outage. This is the highest-availability topology.
 {: shortdesc}
 
 ## Before you begin

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-08"
+lastupdated: "2026-12-30"
 
 keywords: licensed firewall release notes, FortiGate updates, licensed firewall changes
 
@@ -14,10 +14,10 @@ content-type: release-note
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Release notes for FortiGate-VM licensed firewall
+# FortiGate-VM licensed firewall release notes on IBM Cloud VPC
 {: #licensed-firewall-release-notes}
 
-Use these release notes to learn about the latest updates to the FortiGate-VM licensed firewall on IBM Cloud VPC.
+Use these release notes to learn about the latest updates, new features, and improvements to the FortiGate-VM licensed firewall on IBM Cloud VPC.
 {: shortdesc}
 
 ## October 2026

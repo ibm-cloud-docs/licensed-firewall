@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiFlex not accessible, Fortinet license infrastructure, FortiGate license failure, FortiFlex outage, license service unavailable
 
@@ -14,12 +14,12 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# What do I do if the Fortinet FortiFlex infrastructure is not accessible?
+# Why can't my FortiGate-VM reach Fortinet FortiFlex?
 {: #troubleshoot-fortiflex-not-accessible}
 {: troubleshoot}
 {: support}
 
-The FortiGate-VM instance cannot reach the Fortinet FortiFlex licensing infrastructure, and license registration or validation is failing.
+The FortiGate-VM instance on IBM Cloud cannot reach the Fortinet FortiFlex licensing infrastructure, and license registration or validation is failing.
 {: shortdesc}
 
 The FortiGate-VM license status shows as `Invalid` and the instance cannot register or validate its license. The failure occurs even though outbound internet connectivity from the instance appears to be working correctly.

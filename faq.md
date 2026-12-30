@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-11-23"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate FAQ, licensed firewall questions, license plan, FortiGate VPC, firewall billing, resize firewall, HA firewall
 
@@ -15,10 +15,10 @@ content-type: faq
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ for FortiGate-VM licensed firewall
+# FAQs for FortiGate-VM licensed firewall on IBM Cloud VPC
 {: #my-service-faq}
 
-Frequently asked questions for the FortiGate licensed firewall on IBM Cloud VPC.
+Get answers to frequently asked questions about the FortiGate-VM licensed firewall on IBM Cloud VPC, including pricing, licensing, and deployment.
 {: shortdesc}
 
 ## Where can I find pricing information?

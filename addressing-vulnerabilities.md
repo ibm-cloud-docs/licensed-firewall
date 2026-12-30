@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate vulnerability, firmware update, PSIRT advisory, FortiOS patch, security advisory, vulnerability management, FortiGate upgrade, Fortinet notifications, fabric upgrade
 
@@ -13,10 +13,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing firmware updates and vulnerability patches
+# Managing firmware updates and vulnerability patches on IBM Cloud
 {: #addressing-vulnerabilities}
 
-Keeping abreast of Fortinet security advisories and applying firmware updates in a timely manner is your responsibility. IBM manages licensing and provides support coordination but does not apply updates to customer-managed FortiGate-VM instances on your behalf.
+Stay up to date with Fortinet security advisories and apply firmware updates and vulnerability patches in a timely manner on your FortiGate-VM instances on IBM Cloud. This is your responsibility. IBM manages licensing and provides support coordination but does not apply updates to customer-managed FortiGate-VM instances on your behalf.
 {: shortdesc}
 
 For a full description of customer and IBM responsibilities, see [Shared responsibilities for FortiGate licensed firewall](/docs/licensed-firewall?topic=licensed-firewall-shared-responsibilities).

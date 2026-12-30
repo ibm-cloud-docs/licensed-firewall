@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate support, licensed firewall help, open support case, firewall troubleshooting
 
@@ -13,10 +13,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting help and support for FortiGate-VM licensed firewall
+# Getting help and support for FortiGate-VM on IBM Cloud
 {: #help-and-support}
 
-If you experience an issue or have questions when you use the FortiGate licensed firewall, you can use the following resources before you open an IBM support case.
+Resolve issues and find answers for the FortiGate-VM licensed firewall on IBM Cloud by using the following resources before you open an IBM support case.
 {: shortdesc}
 
 * Ask a question in the [Paver AI assistant](/docs/paver?topic=paver-getting-started) from the console or the `paver` CLI.

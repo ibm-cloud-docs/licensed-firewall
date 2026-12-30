@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate IPS, antivirus, web filtering, application control, security profiles, FortiGate security services, intrusion prevention, deep packet inspection, SSL inspection, TLS inspection
 
@@ -12,10 +12,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Enabling security services
+# Enabling FortiGate security services on IBM Cloud
 {: #enable-security-services}
 
-FortiGate security services extend basic firewall policies with deep traffic inspection capabilities. Available services depend on your license tier.
+Enable FortiGate security services, such as intrusion prevention and antivirus, on IBM Cloud to extend basic firewall policies with deep traffic inspection capabilities. Available services depend on your license tier.
 {: shortdesc}
 
 Security services are applied to traffic by attaching security profiles to firewall policies. A firewall policy must exist before you can attach a security profile to it. For instructions on creating firewall policies, see [Configuring your FortiGate firewall after deployment](/docs/licensed-firewall?topic=licensed-firewall-configuring-fortigate).

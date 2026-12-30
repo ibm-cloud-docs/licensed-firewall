@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-07"
+lastupdated: "2026-12-30"
 
 keywords: FortiGate cannot connect, FortiGate connection timeout, security group inbound rule, floating IP, FortiGate access
 
@@ -14,12 +14,12 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why can't I connect to my FortiGate-VM after deployment?
+# Why can't I connect to my FortiGate-VM on IBM Cloud?
 {: #troubleshoot-cannot-connect}
 {: troubleshoot}
 {: support}
 
-After you deploy a FortiGate-VM firewall, you cannot connect to the FortiGate web console or SSH.
+After you deploy FortiGate-VM on IBM Cloud, you cannot connect to the FortiGate web console or SSH. Check security group rules, IP addresses, and firewall policies.
 {: shortdesc}
 
 Attempts to reach the FortiGate-VM in a browser or over SSH time out. The floating IP is visible in your VPC resources, but the firewall does not respond.

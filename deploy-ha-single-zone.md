@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-12"
+lastupdated: "2026-12-30"
 
 keywords: deploy firewall, FortiGate, HA single zone, high availability, Terraform, Schematics
 
@@ -12,10 +12,10 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deploying a FortiGate-VM HA Single Zone firewall
+# Deploying a FortiGate-VM HA Single Zone firewall on IBM Cloud VPC
 {: #deploy-ha-single-zone}
 
-The HA Single Zone offering deploys two FortiGate-VM next-generation firewall instances as an active/passive (A/P) cluster within a single availability zone. The IBM Cloud SDN connector monitors cluster health and triggers automatic failover if the active node becomes unavailable, with no manual intervention required. This topology is recommended for production workloads that require redundancy within a zone.
+Learn how to deploy a highly available FortiGate-VM firewall in a single zone on IBM Cloud VPC for production workloads that require redundancy within a zone. The HA Single Zone offering deploys two FortiGate-VM next-generation firewall instances as an active/passive (A/P) cluster within a single availability zone. The IBM Cloud SDN connector monitors cluster health and triggers automatic failover if the active node becomes unavailable, with no manual intervention required.
 {: shortdesc}
 
 ## Before you begin

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-09-28"
+lastupdated: "2026-12-30"
 
 keywords: resize firewall, change license plan, vsi resize, firewall profile, firewall migration
 
@@ -12,7 +12,7 @@ subcollection: licensed-firewall
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Resizing a firewall virtual server instance
+# Resizing a licensed firewall virtual server instance
 {: #changing-firewall-instance-profile-or-license-plan}
 
 After you deploy a licensed firewall, you can resize the virtual server instance to change the number of vCPUs and memory. However, resizing the virtual server instance does not change the license plan. The license plan is fixed at deployment time and you continue to be billed for it regardless of any resize operations.
